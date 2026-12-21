@@ -18,6 +18,7 @@ Requires root, LSPosed and [Spicy EX](https://github.com/amarinne/spicy-ex).
 
 - Spicy EX lyrics on HyperOS lock screen and AOD, and Samsung One UI 7 AOD.
 - Line-, word- and syllable-synchronized karaoke.
+- Set the lyric frame rate separately for AOD and lock screen under **Effects**.
 - Transliteration and translation with Spicy EX.
 
 - AOD clock placement and burn-in movement.
@@ -48,7 +49,9 @@ APK from [Releases](https://github.com/amarinne/hyperglow/releases).
 
 ## Build
 
-JDK 21 and an Android SDK are required. No credentials or accounts are needed — every dependency
+JDK 21 and an Android SDK with platform `android-37.2` (API 37.2, `compileSdk = 37` /
+`compileSdkMinor = 2`) are required; Gradle downloads the platform automatically when `ANDROID_HOME`
+is writable and SDK licenses are accepted. No credentials or accounts are needed — every dependency
 resolves from Google's Maven repository and Maven Central.
 
 ```sh
